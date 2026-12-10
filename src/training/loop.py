@@ -88,7 +88,7 @@ def train(config : TrainConfig, data : TrainingData, *, device : torch.device, n
     history : list[HistoryPoint] = []
 
     if checkpoint_path is not None and checkpoint_path.exists():
-        state = torch.load(checkpoint_path, map_location=device, weights_only=True)
+        state = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
         model.load_state_dict(state["model"])
         optimizer.load_state_dict(state["optimizer"])
         schedule.load_state_dict(state["schedule"])
