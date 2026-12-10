@@ -1,0 +1,18 @@
+# Dataset and local environment
+/data
+/venv
+*.egg-info/
+
+# Model weights and checkpoints stay on the training machines; everything else in results/ is committed
+/results/weights/
+*.pt
+*.tmp
+
+# Smoke-profile output is only for checking that the pipeline runs
+/results_smoke/
+
+# Python and Jupyter
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
