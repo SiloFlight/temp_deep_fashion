@@ -1,0 +1,20 @@
+{
+  "arch": "resnet101",
+  "pretrained": true,
+  "epochs": 4.0,
+  "batch_size": 64,
+  "backbone_lr": 0.0001,
+  "head_lr": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": {
+    "kind": "step",
+    "step_every_iterations": 4000,
+    "gamma": 0.1,
+    "patience": null
+  },
+  "evals_per_epoch": 6,
+  "eval_subset_size": 2000,
+  "seed": 2,
+  "train_fraction": 1.0,
+  "shuffle_labels": false
+}

@@ -1,0 +1,14 @@
+{
+  "depth": {
+    "winner": "resnet101",
+    "reason": "score 0.2831 beats resnet34 (0.2494) by more than 0.0044"
+  },
+  "schedule": {
+    "winner": "step",
+    "reason": "score 0.2944 beats fixed (0.2831) by more than 0.0044"
+  },
+  "final": {
+    "winner": "scratch: pretrained (fine-tune)",
+    "reason": "score 0.2996 beats schedule: step (0.2944) by more than 0.0044"
+  }
+}
